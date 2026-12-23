@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session rename command",
+    "description": "Adds the /rename slash command. /rename <title> renames the current session and pins the title; without an argument the registered title provider (model-backed when mounted) summarizes the conversation — the same path as the settings page's regenerate button. Takes effect immediately from the composer, without a model turn."
+  }
+}
