@@ -1,7 +1,7 @@
 {
   "name": "dsh-command-rename",
-  "version": "1.0.0",
-  "description": "DeepSeek Harness plugin: adds the /rename <title> slash command to rename the current session instantly from the composer, or auto-generate a title when no argument is given.",
+  "version": "1.0.1",
+  "description": "DSH 插件：/rename <标题> 立即重命名当前会话；不带参数时 AI 自动生成标题。 DSH plugin: /rename <title> to rename the current session instantly from the composer; auto-generates a title without arguments.",
   "license": "MIT",
   "author": "jietian10",
   "homepage": "https://github.com/jietian10/dsh-command-rename#readme",
